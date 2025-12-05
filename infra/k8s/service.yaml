@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: boring-curie-ecc5416a5c-srv
+spec:
+  selector:
+    app: boring-curie-ecc5416a5c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
